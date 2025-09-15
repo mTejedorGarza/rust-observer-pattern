@@ -1,0 +1,1 @@
+The Observer Pattern in Rust is very useful in event systems, GUIs, notifications, and reactive programming. In Rust, we can implement it in several ways, but the most common is to use traits + Vec of observers or channels (mpsc).
